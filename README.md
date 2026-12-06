@@ -1,2 +1,34 @@
-# Nexora
-A desktop toolkit for Android system analysis, ROM inspection, and device exploration. Analyze firmware contents, explore Android properties, inspect connected devices, and compare system configurations through a clean, modular interface built for Android developers and enthusiasts.
+# 🚀 Nexora
+
+### Android System Analysis Toolkit
+
+**Nexora** — настольный инструмент для анализа Android-систем, исследования прошивок и изучения конфигураций подключённых устройств.
+
+Проект объединяет инструменты для работы с Android ROM, системными свойствами и информацией об устройствах в одном минималистичном интерфейсе.
+
+> 🎯 **Цель проекта:** создать удобный и расширяемый инструмент, который поможет разработчикам, энтузиастам Android и создателям кастомных прошивок исследовать внутреннее устройство Android.
+
+## ✨ Основные возможности
+
+- 📦 **ROM Analyzer** — анализ содержимого Android-прошивок.
+- 🔍 **Property Explorer** — просмотр и исследование Android-свойств.
+- 📱 **Device Explorer** — получение информации о подключённых устройствах через ADB.
+- ⚖️ **Property Diff** — сравнение системных конфигураций.
+- 📊 **Export & Reports** — экспорт результатов анализа.
+
+⚠️ *Перечисленные возможности являются планами разработки и пока не обязательно реализованы.*
+
+## 🛠️ Технологии
+
+- Python 3.12+
+- PySide6
+- Android Debug Bridge (ADB)
+- SQLite
+- pytest
+
+## 🚧 Статус разработки
+
+Nexora находится на ранней стадии разработки.
+
+Проект создаётся с использованием AI-assisted development: AI-инструменты помогают с проектированием, написанием кода, тестированием и анализом ошибок.
+
